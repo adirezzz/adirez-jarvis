@@ -2,8 +2,8 @@ import telebot
 import os
 from flask import Flask
 
-TOKEN = 9284266449:AAG20TgVenEyYp4OQjPJygVIE3Ci0X08jmY
-OWNER_ID = 5050085245
+TOKEN = "9284266449:AAG20TgVenEyYp4OQjPJygVIE3Ci0X08jmY"
+OWNER_ID = "5050085245"
 
 
 bot = telebot.TeleBot(TOKEN)
